@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cpsmod",
+  "version": "${version}",
+  "name": "CPS Watcher",
+  "description": "Tracks your clicks-per-second and shows a warning overlay when you're clicking at or above 20 CPS.",
+  "authors": [
+    "you"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": null,
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.cpsmod.CpsModClient"
+    ]
+  },
+  "mixins": [
+    "cpsmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
